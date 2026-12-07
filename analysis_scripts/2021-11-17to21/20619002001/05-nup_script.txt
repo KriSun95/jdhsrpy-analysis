@@ -6,3 +6,4 @@ nuscreen infile=nu20619002001B06_cl.evt gtiscreen=no evtscreen=yes gtiexpr=NONE 
 # now go and get your region and time range!
 
 ### For time and region screening add time fits file to nuproducts call
+

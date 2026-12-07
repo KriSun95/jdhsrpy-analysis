@@ -1,0 +1,89 @@
+## Screen out the none Grade 0 events
+nuscreen infile=nu80414202001A06_chu23_S_cl.evt gtiscreen=no evtscreen=yes gtiexpr=NONE gradeexpr=0 statusexpr=NONE outdir=./ hkfile=./nu80414202001A_fpm.hk outfile=nu80414202001A06_chu23_S_cl_grade0.evt
+
+nuscreen infile=nu80414202001B06_chu23_S_cl.evt gtiscreen=no evtscreen=yes gtiexpr=NONE gradeexpr=0 statusexpr=NONE outdir=./ hkfile=./nu80414202001B_fpm.hk outfile=nu80414202001B06_chu23_S_cl_grade0.evt
+
+### For time screening add time fits file to nuproducts call
+#2628
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2628 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2628/fpma_2628.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2628/time2628_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2628 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2628/fpmb_2628.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2628/time2628_gti.fits
+
+#2831
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2831 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831/fpma_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2831/time2831_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2831 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831/fpmb_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2831/time2831_gti.fits
+
+#3134
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time3134 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time3134/fpma_3134.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time3134/time3134_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time3134 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time3134/fpmb_3134.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time3134/time3134_gti.fits
+
+#3437
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time3437 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time3437/fpma_3437.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time3437/time3437_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time3437 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time3437/fpmb_3437.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time3437/time3437_gti.fits
+
+
+# full Time
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./fullTime extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./fullTime/fpma_fullTime.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./fullTime/timeFull_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./fullTime extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./fullTime/fpmb_fullTime.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./fullTime/timeFull_gti.fits
+
+
+
+
+
+#All Grades
+## Peak - 3134
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time3134_allGrades extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl.evt bkgextract=no srcregionfile=./time3134_allGrades/fpma_3134.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time3134_allGrades/time3134_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time3134_allGrades extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl.evt bkgextract=no srcregionfile=./time3134_allGrades/fpmb_3134.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time3134_allGrades/time3134_gti.fits
+
+
+## rise - 2831
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2831_allGrades extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl.evt bkgextract=no srcregionfile=./time2831_allGrades/fpma_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2831_allGrades/time2831_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2831_allGrades extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl.evt bkgextract=no srcregionfile=./time2831_allGrades/fpmb_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2831_allGrades/time2831_gti.fits
+
+
+
+
+
+# Grades 0-4
+## Screen out the none Grade 0-4 events
+nuscreen infile=nu80414202001A06_chu23_S_cl.evt gtiscreen=no evtscreen=yes gtiexpr=NONE gradeexpr=0-4 statusexpr=NONE outdir=./ hkfile=./nu80414202001A_fpm.hk outfile=nu80414202001A06_chu23_S_cl_grade0to4.evt
+
+nuscreen infile=nu80414202001B06_chu23_S_cl.evt gtiscreen=no evtscreen=yes gtiexpr=NONE gradeexpr=0-4 statusexpr=NONE outdir=./ hkfile=./nu80414202001B_fpm.hk outfile=nu80414202001B06_chu23_S_cl_grade0to4.evt
+
+
+## preflare - 2628
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2628_grade0to4 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0to4.evt bkgextract=no srcregionfile=./time2628_grade0to4/fpma_2628.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2628_grade0to4/time2628_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2628_grade0to4 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0to4.evt bkgextract=no srcregionfile=./time2628_grade0to4/fpmb_2628.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2628_grade0to4/time2628_gti.fits
+
+
+## rise - 2831
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2831_grade0to4 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0to4.evt bkgextract=no srcregionfile=./time2831_grade0to4/fpma_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2831_grade0to4/time2831_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2831_grade0to4 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0to4.evt bkgextract=no srcregionfile=./time2831_grade0to4/fpmb_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2831_grade0to4/time2831_gti.fits
+
+
+
+
+
+# normal analysis (Grade 0) for the breakdown of the rise time
+#2829
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2831_breakdown/time2829 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831_breakdown/time2829/fpma_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2831_breakdown/time2829/time2829_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2831_breakdown/time2829 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831_breakdown/time2829/fpmb_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2831_breakdown/time2829/time2829_gti.fits
+
+#2930
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2831_breakdown/time2930 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831_breakdown/time2930/fpma_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2831_breakdown/time2930/time2930_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2831_breakdown/time2930 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831_breakdown/time2930/fpmb_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2831_breakdown/time2930/time2930_gti.fits
+
+#3031
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./time2831_breakdown/time3031 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831_breakdown/time3031/fpma_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./time2831_breakdown/time3031/time3031_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./time2831_breakdown/time3031 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./time2831_breakdown/time3031/fpmb_2831.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./time2831_breakdown/time3031/time3031_gti.fits

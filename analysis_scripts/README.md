@@ -6,8 +6,15 @@ This directory will contain real scripts I've used to perform analysis for a giv
 Currently under investigation
 -----------------------------
 
+2018-Sept-11 to 14
+******************
+
+- orbit 5 (obsid: 80414202001)
+
+  - 2018-09-09T10:25:00, 2018-09-09T11:25:00
+
 2021-Nov-19 to 20
-*****************
+******************
 
 - orbit 1
   
@@ -31,7 +38,7 @@ Currently under investigation
   - 2021-11-20T02:41:30, 2021-11-20T02:44:30
 
 2021-Nov-21 to 22
-*****************
+******************
 
 - orbit 1
 

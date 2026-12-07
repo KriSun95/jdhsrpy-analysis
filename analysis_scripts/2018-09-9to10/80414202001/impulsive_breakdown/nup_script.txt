@@ -1,0 +1,16 @@
+# 2830
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./impulsive_breakdown/2830 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./impulsive_breakdown/2830/fpma_2830.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./impulsive_breakdown/2830/gti_a.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./impulsive_breakdown/2830 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./impulsive_breakdown/2830/fpmb_2830.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./impulsive_breakdown/2830/gti_b.fits
+
+
+# 3031
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./impulsive_breakdown/3031 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./impulsive_breakdown/3031/fpma_3031.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./impulsive_breakdown/3031/gti_a.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./impulsive_breakdown/3031 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./impulsive_breakdown/3031/fpmb_3031_adjusted.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./impulsive_breakdown/3031/gti_b.fits
+
+
+# 3133
+nuproducts indir=./ instrument=FPMA steminputs=nu80414202001 outdir=./impulsive_breakdown/3133 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001A06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./impulsive_breakdown/3133/fpma_3133.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001A_fpm.hk usrgtifile=./impulsive_breakdown/3133/gti_a.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu80414202001 outdir=./impulsive_breakdown/3133 extended=no runmkarf=yes runmkrmf=yes infile=nu80414202001B06_chu23_S_cl_grade0.evt bkgextract=no srcregionfile=./impulsive_breakdown/3133/fpmb_3133_adjusted.reg  attfile=./nu80414202001_att.fits hkfile=./nu80414202001B_fpm.hk usrgtifile=./impulsive_breakdown/3133/gti_b.fits
