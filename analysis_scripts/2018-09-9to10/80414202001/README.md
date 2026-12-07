@@ -11,3 +11,9 @@ The impulsive phase was then broken down into 3 different times which extended a
 The impulsive flare was found to contain non-thermal emission.
 
 The Notebooks labelled with "impulsive-breakdown" refer to the breakdown of the impulsive phase, the ones without that in the title refer to fitting the original 2831 range.
+
+What are the files:
+
+- The ``nup`` files contain the lines used with the [NuSTAR Pipeline](https://krisun95.github.io/jdhsrpy/setting_up_nustar_data.html#processing-nustar-data) to produce the spectral files from the downloaded ones.
+- The [time filter](https://krisun95.github.io/jdhsrpy/auto_examples/plot_full_pipeline.html#gti-file) and ["seeSpectrum"](https://krisun95.github.io/jdhsrpy/auto_examples/plot_nustar_spectral_fitting.html#inspecting-the-spectrum) Python scripts rely on the legacy code so these probably will not run as is but are incredibly simple to recreate via the extensive tools made available in ``jdhsrpy``.
+- The region files were created using [SAOImageDS9](https://krisun95.github.io/jdhsrpy/setting_up_nustar_data.html#getting-a-region-file) but this can now be created in the available codebase directly as described in the previous link.
