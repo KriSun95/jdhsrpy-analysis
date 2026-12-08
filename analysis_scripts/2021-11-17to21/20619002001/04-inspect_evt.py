@@ -22,7 +22,7 @@ CREATE_FILES_FLARE = False
 
 obs_id = "20619002001"
 
-file_dir = "/Users/kris/Documents/umnPostdoc/projects/analysis/nustarNov2021/data/nsNov2021on17-19-21/nustarFiles/nsNov19/20619002001/"
+file_dir = f"/Users/kris/Documents/umnPostdoc/projects/analysis/nustarNov2021/data/nsNov2021on17-19-21/nustarFiles/nsNov19/{obs_id}/"
 
 orig_files = [
     os.path.join(file_dir, f"event_cl/nu{obs_id}A06_cl_grade0.evt"),

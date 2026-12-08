@@ -7,3 +7,14 @@ nuscreen infile=nu20619002001B06_cl.evt gtiscreen=no evtscreen=yes gtiexpr=NONE 
 
 ### For time and region screening add time fits file to nuproducts call
 
+## pre-flare time 20211120004630_to_20211120005100
+nuproducts indir=./ instrument=FPMA steminputs=nu20619002001 outdir=./20211120004630_to_20211120005100/ extended=no runmkarf=yes runmkrmf=yes infile=nu20619002001A06_cl_grade0.evt bkgextract=no srcregionfile=./20211120004630_to_20211120005100/fpmA_reg.reg  attfile=./nu20619002001_att.fits hkfile=./nu20619002001A_fpm.hk usrgtifile=./20211120004630_to_20211120005100/4630_to_5100_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu20619002001 outdir=./20211120004630_to_20211120005100/ extended=no runmkarf=yes runmkrmf=yes infile=nu20619002001B06_cl_grade0.evt bkgextract=no srcregionfile=./20211120004630_to_20211120005100/fpmB_reg.reg  attfile=./nu20619002001_att.fits hkfile=./nu20619002001B_fpm.hk usrgtifile=./20211120004630_to_20211120005100/4630_to_5100_gti.fits
+
+
+## flare time 20211120005100_to_20211120005530
+nuproducts indir=./ instrument=FPMA steminputs=nu20619002001 outdir=./20211120005100_to_20211120005530/ extended=no runmkarf=yes runmkrmf=yes infile=nu20619002001A06_cl_grade0.evt bkgextract=no srcregionfile=./20211120005100_to_20211120005530/fpmA_reg.reg  attfile=./nu20619002001_att.fits hkfile=./nu20619002001A_fpm.hk usrgtifile=./20211120005100_to_20211120005530/5100_to_5530_gti.fits
+
+nuproducts indir=./ instrument=FPMB steminputs=nu20619002001 outdir=./20211120005100_to_20211120005530/ extended=no runmkarf=yes runmkrmf=yes infile=nu20619002001B06_cl_grade0.evt bkgextract=no srcregionfile=./20211120005100_to_20211120005530/fpmB_reg.reg  attfile=./nu20619002001_att.fits hkfile=./nu20619002001B_fpm.hk usrgtifile=./20211120005100_to_20211120005530/5100_to_5530_gti.fits
+

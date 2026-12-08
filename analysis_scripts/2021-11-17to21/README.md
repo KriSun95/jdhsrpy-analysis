@@ -11,7 +11,7 @@ NuSTAR OBSIDs are:
     - [published SOL2021-11-17T21:14 event](https://ui.adsabs.harvard.edu/abs/2024MNRAS.529..702C/abstract)
 - November 19
   - 20619001001
-  - 20619002001
+  - [20619002001](./20619002001)
   - [20619003001](./20619003001)
 - November 21
   - 20620001001
